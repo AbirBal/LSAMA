@@ -171,7 +171,7 @@
       /* navbar mobile : géré par navbar.css */
       .slideshow { height: 340px; }
       .slide-caption { left: 24px; right: 24px; bottom: 40px; max-width: 100%; }
-      .slide-caption h1 { font-size: 1.5rem; }
+      .slide-caption h1, .slide-caption h2 { font-size: 1.5rem; }
       .stats-band { flex-wrap: wrap; }
       .stat-item { flex: 1 1 50%; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.08); }
       .about { flex-direction: column; padding: 48px 24px; }
@@ -318,7 +318,7 @@
   /* Slideshow */
   .slideshow { height: 320px; }
   .slide-caption { left: 20px; right: 20px; bottom: 40px; }
-  .slide-caption h1 { font-size: 1.4rem; }
+  .slide-caption h1, .slide-caption h2 { font-size: 1.4rem; }
   .slide-caption p { font-size: 0.9rem; }
 
   /* Stats */

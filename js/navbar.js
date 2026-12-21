@@ -75,7 +75,7 @@ const translations = {
     'footer-nav':    'Navigation',
     'footer-links':  'Liens utiles',
     'footer-contact':'Contact',
-    'footer-bottom': '© 2025 Laboratoire LSAMA — Tous droits réservés. | LR01ES09 — Université de Tunis El Manar',
+    'footer-bottom': '© 2026 Laboratoire LSAMA — Tous droits réservés. | LR01ES09 — Université de Tunis El Manar',
 
     // ---- Index — Slideshow ----
     'slide1-h1':  'Laboratoire de Spectroscopie Atomique Moléculaire',
@@ -438,7 +438,7 @@ const translations = {
     'footer-nav':    'Navigation',
     'footer-links':  'Useful links',
     'footer-contact':'Contact',
-    'footer-bottom': '© 2025 LSAMA Laboratory — All rights reserved. | LR01ES09 — University of Tunis El Manar',
+    'footer-bottom': '© 2026 LSAMA Laboratory — All rights reserved. | LR01ES09 — University of Tunis El Manar',
 
     // ---- Index — Slideshow ----
     'slide1-h1':  'Laboratory of Atomic and Molecular Spectroscopy',

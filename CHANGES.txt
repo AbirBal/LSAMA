@@ -1,0 +1,27 @@
+LSAMA - fichiers corriges (copier par-dessus les fichiers du meme nom)
+
+index.html
+ - Supprime le script inline duplique (copie de navbar.js). Il declarait deux fois
+   "currentLang" et "translations", ce qui faisait planter js/navbar.js sur la page d'accueil
+   (traductions EN du footer/navbar incompletes).
+ - Chemins d'images images\icon\... -> images/icon/... (4 icones des equipes)
+ - alt "Slide 1/4/5/6/7" -> description reelle
+ - Un seul <h1> (slides 2 et 3 passent en <h2>)
+ - loading="lazy" sur les slides 2-8 et la photo "a propos"
+ - Boutons "Decouvrir" -> "Decouvrir l'equipe"
+ - Balises Open Graph (apercu WhatsApp / LinkedIn / Facebook)
+styles/index.css, styles/style.css
+ - .slide-caption h2 style comme h1 (suite au changement ci-dessus)
+
+A FAIRE A LA MAIN (je ne peux pas inventer le contenu)
+ - Photos manquantes: images/equipe de recherches/jalloul-trabelsi.png (equipe-elibsf.html),
+   souad-lahmar.png et ali-zaidi.png (equipe-mibp.html). L'icone par defaut s'affiche a la place.
+ - Actualites: la plus recente date de mars 2026.
+
+AJOUTS (2e passage)
+ - footer.html, js/navbar.js: copyright 2025 -> 2026 (FR et EN)
+ - annuaire.html: meta description ajoutee
+ - images/ : versions compressees (~800 Ko economises), meme noms de fichiers, a copier par-dessus
+ - cleanup.sh : supprime les CSS/JS/images jamais utilises (git rm, reversible via git)
+ - Les fichiers "xxx#U00e9xxx" sont des doublons crees par l'extraction du .rar, pas dans votre depot.
+ - acceuil.css est conserve (non supprime par cleanup.sh)
