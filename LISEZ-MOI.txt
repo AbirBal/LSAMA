@@ -1,0 +1,7 @@
+Verification Google (Search Console) - controle
+
+- Le fichier google8135682f0ac643e5.html (racine du site) est la verification officielle. NE PAS LE SUPPRIMER.
+- Les balises <meta name="google-site-verification" content="google8135682f0ac643e5.html"> dans 10 pages etaient
+  inutiles (une balise meta attend un code, pas un nom de fichier). Elles sont retirees ici. Aucun effet sur la verification.
+- index.html avait perdu canonical, meta referrer et JSON-LD: remis.
+Copier ces fichiers par-dessus ceux du site, puis git add -A, git commit, git push.
