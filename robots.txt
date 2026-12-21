@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abirbal.github.io/LSAMA/sitemap.xml

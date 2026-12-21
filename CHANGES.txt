@@ -25,3 +25,10 @@ AJOUTS (2e passage)
  - cleanup.sh : supprime les CSS/JS/images jamais utilises (git rm, reversible via git)
  - Les fichiers "xxx#U00e9xxx" sont des doublons crees par l'extraction du .rar, pas dans votre depot.
  - acceuil.css est conserve (non supprime par cleanup.sh)
+
+SEO + SECURITE (3e passage)
+ - Toutes les pages: <link rel="canonical">, Open Graph + twitter:card, meta referrer
+ - index.html: donnees structurees JSON-LD (ResearchOrganization) pour Google
+ - sitemap.xml + robots.txt (a la racine du site). Ensuite: declarer le sitemap dans Google Search Console.
+ - 56 liens target="_blank" -> rel="noopener noreferrer" (empeche le reverse-tabnabbing)
+ - contact.html: iframe Google Maps avec sandbox + referrerpolicy strict
